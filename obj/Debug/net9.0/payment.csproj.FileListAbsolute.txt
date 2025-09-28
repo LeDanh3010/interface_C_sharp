@@ -1,0 +1,14 @@
+C:\Users\nguye\Desktop\payment\bin\Debug\net9.0\payment.exe
+C:\Users\nguye\Desktop\payment\bin\Debug\net9.0\payment.deps.json
+C:\Users\nguye\Desktop\payment\bin\Debug\net9.0\payment.runtimeconfig.json
+C:\Users\nguye\Desktop\payment\bin\Debug\net9.0\payment.dll
+C:\Users\nguye\Desktop\payment\bin\Debug\net9.0\payment.pdb
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\payment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\payment.AssemblyInfoInputs.cache
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\payment.AssemblyInfo.cs
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\payment.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\payment.dll
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\refint\payment.dll
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\payment.pdb
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\payment.genruntimeconfig.cache
+C:\Users\nguye\Desktop\payment\obj\Debug\net9.0\ref\payment.dll
